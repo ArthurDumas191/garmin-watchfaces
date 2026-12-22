@@ -1,5 +1,4 @@
-# garmin-watchfaces
-Adoro esportes e tenho um relógio garmin para consultar métricas, o único problema era que eu não achava mostradores de relógio estéticos e funcionais. Resolvi fazer meus próprios com programação em Monkey C.
+
 # Garmin Watchfaces — Design, Monkey C & Monetização
 
 Coleção de mostradores (watchfaces) comerciais desenvolvidos para smartwatches Garmin usando **Monkey C**, **Connect IQ SDK** e monetização via **KiezelPay** — do conceito visual à publicação em loja, passando por compatibilidade multi-dispositivo e proteção de telas AMOLED.
